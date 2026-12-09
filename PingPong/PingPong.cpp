@@ -1,4 +1,4 @@
-//using SFML Template
+// iD Tech Game Plan - SFML Template
 #include "paddle.h"
 #include "ball.h"
 #include <iostream>
@@ -32,7 +32,7 @@ int main()
 	Paddle enemyPaddle(windowWidth / 2, 20);
 
 	//Ball ball(windowWidth / 2, 1);
-	const int numBalls = 30;
+	const int numBalls = 2;
 	Ball balls[numBalls];
 	for (int i = 0; i < numBalls; i++) {
 		balls[i].setPosition(windowWidth / 2 , windowHeight / 2);
