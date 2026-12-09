@@ -112,3 +112,7 @@ lightens it while the mouse is over it.
 **Note:** the game has no frame-rate limit, so it runs as fast as your computer allows, and ball and paddle speed depend on the
 machine. Adding `window.setFramerateLimit(60);` after creating the window (and raising the speeds to match) would make it
 consistent.
+
+## Notes
+
+- Branch `local-unmerged-2021` holds local edits from this machine (commit `d2ee657`, plus a README aligned to readme-format) that conflict with `master` in code files. It still needs to be merged into `master` and the conflicts fixed: `git merge local-unmerged-2021`.
